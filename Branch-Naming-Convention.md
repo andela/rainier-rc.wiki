@@ -1,17 +1,23 @@
-#Branch Naming
-Branches created should be named using this format:
+### Branch Naming
+***
+Branches created should be named using the following format:
 
-`<story type>/<story id>/<3-4 word story description>`
+```
+{story type}-{story summary}-{pivotal tracker id}
+```
 
-#Example
+`story type` - Indicates the context of the branch and should be one of:
 
-`chore/111504508/hello-rainier-team`
+- ft == Feature
+- bg == Bug
+- ch == Chore
 
-The story type indicates the context of the branch and should be written in full and with lowercase letters:
+`story summary` - Short 2-3 words summary about what the branch contains
 
-* feature
-* chore
-* bug
-* release
+`pivotal tracker id` - The Id of the pivotal tracker story associated with the commit
 
-The story description is a summary about the purpose of the branch.It is delimited with hyphen (-). For example, travis-ci-setup
+**Example**
+
+```
+ft-resources-rest-endpoints-111504508
+```
